@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BetNote — Structure replaces noise.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-brand">
+        <span class="brand-mark">BN</span>
+        <span class="brand-name">BetNote</span>
+      </div>
+      <div class="topbar-meta">
+        <span class="meta-item" id="live-clock"></span>
+        <span class="meta-sep">·</span>
+        <span class="meta-item meta-status">
+          <span class="pulse"></span>
+          LIVE
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <p class="eyebrow">
+        <span class="eyebrow-line"></span>
+        BetNote Dashboard — v0.1
+      </p>
+      <h1 class="hero-headline">
+        Structure<br>replaces<br><em>noise.</em>
+      </h1>
+      <p class="hero-sub">
+        High-frequency multi-sport data rendered in a structured, scannable interface.
+        Traditional bookmaker UIs weaponize cognitive overload. BetNote inverts that —
+        hierarchy first, signal over spectacle.
+      </p>
+      <div class="hero-tags">
+        <span class="tag">Multi-Sport</span>
+        <span class="tag">Live Data</span>
+        <span class="tag">Dashboard Sprint</span>
+        <span class="tag">Placeholder Build</span>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Summary statistics">
+
+      <div class="stat-card">
+        <div class="stat-header">
+          <span class="stat-label">Active Positions</span>
+          <span class="stat-icon">◈</span>
+        </div>
+        <div class="stat-value" data-target="148">0</div>
+        <div class="stat-delta positive">+12 this session</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-header">
+          <span class="stat-label">Live Events</span>
+          <span class="stat-icon live-dot">◉</span>
+        </div>
+        <div class="stat-value" data-target="32">0</div>
+        <div class="stat-delta neutral">Across 6 sports</div>
+      </div>
+
+      <div class="stat-card stat-card--accent">
+        <div class="stat-header">
+          <span class="stat-label">Aggregate Odds</span>
+          <span class="stat-icon">◇</span>
+        </div>
+        <div class="stat-value" data-target-float="24.18" data-prefix="+">0</div>
+        <div class="stat-delta positive">↑ 3.2 from open</div>
+      </div>
+
+    </section>
+
+    <section class="filter-bar" aria-label="Filters">
+      <div class="filter-group">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="NBA">NBA</button>
+        <button class="filter-btn" data-filter="EPL">EPL</button>
+        <button class="filter-btn" data-filter="UCL">UCL</button>
+        <button class="filter-btn" data-filter="F1">F1</button>
+        <button class="filter-btn" data-filter="Tennis">Tennis</button>
+      </div>
+      <div class="filter-right">
+        <span class="row-count" id="row-count"></span>
+      </div>
+    </section>
+
+    <section class="table-section" aria-label="Position table">
+
+      <div class="table-header" role="row">
+        <span class="col-sport">Sport</span>
+        <span class="col-match">Match</span>
+        <span class="col-round">Round</span>
+        <span class="col-odds">Odds</span>
+        <span class="col-status">Status</span>
+      </div>
+
+      <div id="positions" role="rowgroup"></div>
+
+      <div class="table-footer">
+        <span id="footer-label"></span>
+        <span class="footer-note">Simulated data · Placeholder build</span>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>BetNote · Dashboard Sprint · 2025</span>
+      <span>Structure replaces noise.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
